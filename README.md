@@ -1,6 +1,10 @@
 <!-- Header Image -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=22c55e&height=150&section=header" width="100%"/>
 
+<p align="center">
+  <img src="./assets/id.png?v=1" width="220" alt="Harshal Pednekar" />
+</p>
+
 <h1 align="center">👋 Hi, I'm Harshal Pednekar</h1>
 
 <p align="center">
@@ -176,26 +180,35 @@ For me, engineering is about taking complex data, driving team execution, and bu
 
 ## 🤝 Let's Connect & Collaborate
 
-<p align="center">
-  I'm always open to interesting projects, hackathon collabs, and new opportunities.
-</p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/harshal-pednekar-066554361" target="_blank">
-    <img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:harsh.pednekar@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/EMAIL%20ME-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://github.com/harshalnnpednekar" target="_blank">
-    <img src="https://img.shields.io/badge/FOLLOW%20ON%20GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="Follow" />
-  </a>
-</p>
-
-<p align="center">
-  <br>
-  <em>"Build things that actually work."</em>
-</p>
+<table align="center">
+  <tr>
+    <td align="center" valign="bottom" width="280">
+      <img src="./assets/right_pointing.png?v=1" width="260" alt="Harshal Pednekar pointing to connect links" />
+    </td>
+    <td align="center" valign="middle">
+      <p>
+        I'm always open to interesting projects, hackathon collabs, and new opportunities.
+      </p>
+      <p>
+        <a href="https://harshal-pednekar-portfolio.vercel.app/" target="_blank">
+          <img src="https://img.shields.io/badge/PORTFOLIO-2563EB?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+        </a>
+        <a href="https://www.linkedin.com/in/harshal-pednekar-066554361" target="_blank">
+          <img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+        </a>
+        <a href="mailto:harsh.pednekar@gmail.com" target="_blank">
+          <img src="https://img.shields.io/badge/EMAIL%20ME-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+        </a>
+        <a href="https://github.com/harshalnnpednekar" target="_blank">
+          <img src="https://img.shields.io/badge/FOLLOW%20ON%20GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="Follow" />
+        </a>
+      </p>
+      <p>
+        <em>"Build things that actually work."</em>
+      </p>
+    </td>
+  </tr>
+</table>
 
 <!-- Footer Image -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=22c55e&height=150&section=footer" width="100%"/>

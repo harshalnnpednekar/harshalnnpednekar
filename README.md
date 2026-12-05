@@ -1,12 +1,24 @@
-![Intro](./assets/hero.svg?v=1)
+<a name="top"></a>
 
-![About](./assets/about-life.svg?v=1)
+<p align="center">
+  <a href="#top"><img src="./assets/hero.svg?v=1" width="100%" alt="Intro" /></a>
+</p>
 
-![Stack](./assets/stack.svg?v=1)
+<p align="center">
+  <a href="#top"><img src="./assets/about-life.svg?v=1" width="100%" alt="About" /></a>
+</p>
 
-![ID](./assets/id-dashboard.svg?v=1)
+<p align="center">
+  <a href="#top"><img src="./assets/stack.svg?v=1" width="100%" alt="Stack" /></a>
+</p>
 
-![Connect](./assets/connect.svg?v=1)
+<p align="center">
+  <a href="#top"><img src="./assets/id-dashboard.svg?v=1" width="100%" alt="ID" /></a>
+</p>
+
+<p align="center">
+  <a href="#top"><img src="./assets/connect.svg?v=1" width="100%" alt="Connect" /></a>
+</p>
 
 <p align="center">
   <a href="https://harshal-pednekar-portfolio.vercel.app/" target="_blank">
@@ -29,6 +41,6 @@
 | :--- | :--- | :--- |
 | [**Data-Mining-of-Olympic-Athlete-Events-History**](https://github.com/harshalnnpednekar/Data-Mining-of-Olympic-Athlete-Events-History) | Exploratory data mining, statistical trend analysis, and historical pattern discovery across Olympic athlete event datasets | Data Project (Data Mining & Stats) |
 | [**GPU-Budget-Aware-Adaptive-Hyperparameter-Optimization-for-Classical-ML**](https://github.com/harshalnnpednekar/GPU-Budget-Aware-Adaptive-Hyperparameter-Optimization-for-Classical-ML) | Adaptive hyperparameter optimization for classical ML pipelines under constrained GPU compute budgets | ML Project |
-| **Email Spam Detection System** | **97% accuracy** binary classifier using TF-IDF vectorization and Logistic Regression with live prediction UI | ML Project (NLP & Stats) |
+| [**Email Spam Detection System**](https://github.com/harshalnnpednekar/Email-Spam-Detection) | **97% accuracy** binary classifier using TF-IDF vectorization and Logistic Regression with live prediction UI | ML Project (NLP & Stats) |
 | [**OpportunityX**](https://github.com/harshalnnpednekar/OpportunityX) | Full-stack JavaScript platform for discovering and tracking opportunities | Full-Stack |
-| **Nexus Developer Onboarding Agent** | Autonomous onboarding platform adapting learning paths by real-time technical proficiency | GenAI & Agentic AI |
+| [**Nexus Developer Onboarding Agent**](https://github.com/harshalnnpednekar/Nexus-Developer-Onboarding-Agent) | Autonomous onboarding platform adapting learning paths by real-time technical proficiency | GenAI & Agentic AI |
